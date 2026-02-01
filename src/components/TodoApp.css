@@ -1,0 +1,6 @@
+.todo-app input[type=text]{padding:8px;border-radius:6px;border:1px solid #e6edf3;margin-right:8px}
+.todo-app .filters{display:flex;gap:8px;margin:12px 0}
+.todo-app .todo-item{display:flex;gap:8px;align-items:center;padding:8px;border-radius:6px;background:var(--surface);margin-bottom:8px}
+.todo-app .todo-item .task{flex:1}
+.todo-app .priority{border-radius:6px;padding:6px}
+.todo-app .delete{background:var(--danger);padding:6px;border-radius:6px}

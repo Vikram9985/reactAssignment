@@ -1,0 +1,5 @@
+.countdown-timer input{width:140px;padding:8px;border-radius:6px;border:1px solid #e6edf3}
+.countdown-timer p{margin:6px 0}
+.countdown-timer .controls{display:flex;gap:8px;flex-wrap:wrap}
+.countdown-timer button{padding:8px 10px}
+.countdown-timer .completed{color:var(--success);font-weight:600}

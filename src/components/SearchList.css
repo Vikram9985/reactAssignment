@@ -1,0 +1,7 @@
+.search-list{padding:8px}
+.search-list input{width:100%;padding:10px;border-radius:8px;border:1px solid #e6edf3}
+.search-list ul{list-style:none;padding:0;margin:12px 0}
+.search-list li{padding:8px;border-radius:6px;margin:6px 0;background:var(--surface)}
+.search-list li b{background:linear-gradient(90deg,rgba(37,99,235,0.12),rgba(16,185,129,0.06));padding:2px 4px;border-radius:3px}
+.search-list .count{color:var(--muted);font-size:13px}
+.search-list .empty{color:var(--muted);font-style:italic}
